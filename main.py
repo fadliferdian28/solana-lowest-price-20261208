@@ -10,3 +10,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Note: this program does one small thing with the predicted low.
+# It writes that single call, word for word, into entry.txt and then stops.
+# No other file is created and nothing else is printed or changed.
